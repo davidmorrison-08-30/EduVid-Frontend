@@ -3,6 +3,8 @@ name: Deploy to ECS Fargate
 on:
   push:
     branches: [main]
+    workflow_dispatch:
+      inputs: null
 
 permissions:
   id-token: write
